@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>烧钱日记</title>
+  <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+
+<div id="app">
+  <!-- 导航栏 -->
+  <nav class="nav">
+    <span class="nav-brand">💰 烧钱日记</span>
+    <div class="nav-tabs">
+      <span class="nav-tab active" data-page="overview">📊 总览</span>
+      <span class="nav-tab" data-page="records">📋 记录</span>
+      <span class="nav-tab" data-page="stats">📈 统计</span>
+      <span class="nav-tab" data-page="settings">⚙️ 设置</span>
+    </div>
+  </nav>
+
+  <!-- 四个页面 -->
+  <div id="page-overview" class="page active"></div>
+  <div id="page-records" class="page"></div>
+  <div id="page-stats" class="page"></div>
+  <div id="page-settings" class="page"></div>
+</div>
+
+<!-- Capacitor 桥接（必须在 store.js 之前加载） -->
+<script src="capacitor-bridge.js"></script>
+
+<!-- 共享的前端代码 -->
+<script src="src/lib/echarts.min.js"></script>
+<script src="src/lib/xlsx.full.min.js"></script>
+<script src="src/js/store.js"></script>
+<script src="src/js/app.js"></script>
+<script src="src/js/pages/overview.js"></script>
+<script src="src/js/pages/records.js"></script>
+<script src="src/js/pages/stats.js"></script>
+<script src="src/js/pages/settings.js"></script>
+</body>
+</html>
